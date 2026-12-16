@@ -69,8 +69,8 @@ const Contact = () => {
     {
       icon: <Mail size={20} />,
       label: 'Email',
-      value: 'chaitanyakumarreddybijjum@gmail.com',
-      href: 'mailto:chaitanyakumarreddybijjum@gmail.com'
+      value: 'chaitanyakumarreddybijjam24@gmail.com',
+      href: 'mailto:chaitanyakumarreddybijjam24@gmail.com'
     },
     {
       icon: <Linkedin size={20} />,
