@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+FVimport React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ExternalLink, FolderGit2 } from 'lucide-react';
 import './Projects.css';
@@ -7,7 +7,7 @@ const extractLiveUrl = (text) => {
   if (!text) return null;
   
   // 1. Try markdown links like [Live Site](https://url) or [Live Demo](https://url)
-  const mdLinkMatch = text.match(/\[[^\]]*(?:Live|Demo|Website|App|Site)[^\]]*\]\((https?:\/\/[^\s\)]+)\)/i);
+  const mdLinkMatch = text.match(/\[[^\]]*(?:Live|Demo|Website|App|Site)[^\]]*\]\((https?:\/\/[^\s\)]+)\)/i);F
   if (mdLinkMatch && !mdLinkMatch[1].includes('github.com')) {
     return mdLinkMatch[1];
   }
