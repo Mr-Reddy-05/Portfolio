@@ -46,7 +46,7 @@ const Projects = () => {
   useEffect(() => {
     const fetchGithubProjects = async () => {
       try {
-        const response = await fetch('https://api.github.com/users/chaitanyareddy-fullstackdeveloper/repos?sort=updated&per_page=10');
+        const response = await fetch('https://api.github.com/users/Mr-Reddy-05/repos?sort=updated&per_page=10');
         
         if (!response.ok) {
           throw new Error('Failed to fetch projects');
