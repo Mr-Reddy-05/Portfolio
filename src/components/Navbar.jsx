@@ -41,7 +41,7 @@ const Navbar = () => {
 
         {/* Social Links Desktop */}
         <div className="social-links-desktop flex items-center gap-4">
-          <a href="https://github.com/chaitanyareddy-fullstackdeveloper" target="_blank" rel="noreferrer" aria-label="GitHub">
+          <a href="https://github.com/Mr-Reddy-05" target="_blank" rel="noreferrer" aria-label="GitHub">
             <Github className="icon" size={20} />
           </a>
           <a href="https://linkedin.com/in/bijjam-venkata-chaitanya-kumar-reddy" target="_blank" rel="noreferrer" aria-label="LinkedIn">
