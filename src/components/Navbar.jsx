@@ -25,7 +25,7 @@ const Navbar = () => {
     <header className={`navbar ${isScrolled ? 'scrolled' : ''}`}>
       <div className="container flex items-center justify-between h-full">
         <a href="#home" className="logo text-display text-gradient">
-          CB.
+          BVCKR.
         </a>
 
         {/* Desktop Nav */}
