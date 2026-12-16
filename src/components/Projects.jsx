@@ -33,16 +33,6 @@ const Projects = () => {
   const [error, setError] = useState(null);
   const [filter, setFilter] = useState('All');
 
-  // Hardcoded project for Mediconsult AI
-  const mediconsultProject = {
-    title: 'Mediconsult AI',
-    period: 'Recent',
-    category: 'Backend & AI',
-    description: "This project analyzes doctor prescriptions and medical reports, then sends the extracted details to the user's email. It also locates nearby hospitals based on the user's location and includes emergency contact features.",
-    tech: ['AI', 'Backend', 'Email Integration'],
-    links: { live: 'https://mediconsult-ai.base44.app/' }
-  };
-
   useEffect(() => {
     const fetchGithubProjects = async () => {
       try {
@@ -114,12 +104,12 @@ const Projects = () => {
           }
         }));
 
-        setProjects([...mappedProjects, mediconsultProject]);
+        setProjects(mappedProjects);
         setLoading(false);
       } catch (err) {
         console.error(err);
         setError('Unable to load projects from GitHub at this time.');
-        setProjects([mediconsultProject]);
+        setProjects([]);
         setLoading(false);
       }
     };
@@ -176,11 +166,6 @@ const Projects = () => {
                 <div className="skeleton-badge pulse h-4 w-1/4 rounded"></div>
                 <div className="skeleton-text pulse flex-1 mt-4 rounded"></div>
               </div>
-            ))
-          ) : error && projects.length === 1 ? (
-            // Show just fallback if errored
-            projects.map((project, index) => (
-              <ProjectCard key={index} project={project} index={index} />
             ))
           ) : (
             // Actual Filtered Projects
