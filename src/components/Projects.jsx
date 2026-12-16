@@ -1,4 +1,4 @@
-FVimport React, { useState, useEffect } from 'react';
+import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ExternalLink, FolderGit2 } from 'lucide-react';
 import './Projects.css';
