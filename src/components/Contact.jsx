@@ -81,8 +81,8 @@ const Contact = () => {
     {
       icon: <MapPin size={20} />,
       label: 'Location',
-      value: 'Naragayapalem, Andhra Pradesh',
-      href: 'https://www.google.com/maps/place/Naragayapalem,+Andhra+Pradesh+522647/@16.0833184,79.6941565,14z/data=!3m1!4b1!4m6!3m5!1s0x3a4abd57c6a04ad3:0x2b249c1e3d5376ab!8m2!3d16.0925585!4d79.7343791!16s%2Fg%2F12hkt3j5l'
+      value: 'Gachibowli, Hyderabad, Telangana, India',
+      // href: 'https://www.google.com/maps/place/Naragayapalem,+Andhra+Pradesh+522647/@16.0833184,79.6941565,14z/data=!3m1!4b1!4m6!3m5!1s0x3a4abd57c6a04ad3:0x2b249c1e3d5376ab!8m2!3d16.0925585!4d79.7343791!16s%2Fg%2F12hkt3j5l'
     }
   ];
 
