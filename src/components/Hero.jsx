@@ -33,7 +33,7 @@ const Hero = () => {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.2 }}
             >
-              MERN Stack & AI Developer Intern
+              MERN Stack Developer Intern
             </motion.h2>
 
             <motion.p
@@ -42,9 +42,7 @@ const Hero = () => {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.3 }}
             >
-              I build responsive, Mern-stack web applications and AI-enabled solutions.
-              Currently pursuing Software Engineering at BITS Pilani, with a passion for
-              turning complex problems into elegant user experiences.
+              Software Engineering student at BITS Pilani, Goa Campus, building web applications with React and AI-enabled tools. Deployed a live React website for a family-owned rice mill and built an AI health-assistant prototype. Seeking a software development internship to strengthen full-stack and applied AI skills.
             </motion.p>
 
 
@@ -73,8 +71,8 @@ const Hero = () => {
             <div className="relative w-56 h-56 sm:w-72 sm:h-72 lg:w-80 lg:h-80 rounded-full border-4 border-white/10 overflow-hidden shadow-[0_0_40px_rgba(168,85,247,0.2)] hover:border-purple-500/50 transition-all duration-500 group">
               <div className="absolute inset-0 bg-gradient-to-tr from-purple-500/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10 pointer-events-none"></div>
               <img
-                src="https://res.cloudinary.com/dss6kupcu/image/upload/v1774872102/IMG_20251220_170830_2-EDIT_n922o9.jpg"
-                alt="Chaitanya Reddy"
+                src="https://res.cloudinary.com/zycckxn1/image/upload/v1797430068/IMG20251220171716_2.jpg"
+                alt="Bijjam Venkata Chaitanya Kumar Reddy"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
               />
             </div>
